@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security Vulnerability (Private Report)
+    url: https://github.com/kikku25/veilframe/security/advisories/new
+    about: Please report redaction bypasses, CSP issues, or vulnerabilities privately instead of opening a public issue.
+  - name: Security Policy & Threat Model
+    url: https://github.com/kikku25/veilframe/blob/main/SECURITY.md
+    about: Review VeilFrame's local-only threat model, redaction mode guarantees, and reporting instructions.

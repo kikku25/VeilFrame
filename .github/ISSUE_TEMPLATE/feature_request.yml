@@ -1,0 +1,40 @@
+name: Feature request
+description: Propose an improvement or new capability for VeilFrame.
+title: '[Feature]: '
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting an idea! VeilFrame stays **local-only**, **zero runtime dependencies**, and **strict-CSP** by design.
+
+        **Privacy warning:** Never upload unredacted sensitive screenshots as mockups or examples. Use synthetic or Solid-Bar-redacted images only.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What workflow friction are you trying to solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the feature or UX you have in mind.
+    validations:
+      required: true
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Constraint check
+      options:
+        - label: This feature can work 100% locally in the browser with no external requests or uploads.
+          required: true
+        - label: Any images or examples attached contain no unredacted sensitive data.
+          required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered (optional)
+      description: Any workarounds or alternative designs you considered.
