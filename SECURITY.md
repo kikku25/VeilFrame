@@ -48,7 +48,7 @@ If you discover a security or privacy vulnerability (for example: metadata survi
 
 1. **Do not** open a public GitHub issue for unpatched security vulnerabilities.
 2. Submit a private report via GitHub Security Advisories:
-   `https://github.com/kikku25/veilframe/security/advisories/new`
+   `https://github.com/kikku25/VeilFrame/security/advisories/new`
 3. Include a minimal reproduction (using synthetic screenshots only — never attach real secrets or personal data), affected browser/version, and expected vs. actual behavior.
 4. Maintainers aim to acknowledge valid reports promptly, confirm severity, and publish a fix and advisory once verified.
 

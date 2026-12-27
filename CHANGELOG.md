@@ -27,5 +27,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Build-time strict Content Security Policy plugin enforcing zero network uploads.
 - GitHub Actions CI, CodeQL static analysis, GitHub Pages deployment workflow, Dependabot config, and community governance files.
 
-[Unreleased]: https://github.com/kikku25/veilframe/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/kikku25/veilframe/releases/tag/v0.1.0
+[Unreleased]: https://github.com/kikku25/VeilFrame/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/kikku25/VeilFrame/releases/tag/v0.1.0

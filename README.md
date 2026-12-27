@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://kikku25.github.io/veilframe/">
+<a href="https://kikku25.github.io/VeilFrame/">
   <img src="./public/favicon.svg" width="72" height="72" alt="VeilFrame logo" />
 </a>
 
@@ -12,14 +12,14 @@
 </p>
 
 <p>
-  <a href="https://github.com/kikku25/veilframe/actions/workflows/ci.yml">
-    <img src="https://github.com/kikku25/veilframe/actions/workflows/ci.yml/badge.svg" alt="CI" />
+  <a href="https://github.com/kikku25/VeilFrame/actions/workflows/ci.yml">
+    <img src="https://github.com/kikku25/VeilFrame/actions/workflows/ci.yml/badge.svg" alt="CI" />
   </a>
-  <a href="https://github.com/kikku25/veilframe/actions/workflows/codeql.yml">
-    <img src="https://github.com/kikku25/veilframe/actions/workflows/codeql.yml/badge.svg" alt="CodeQL" />
+  <a href="https://github.com/kikku25/VeilFrame/actions/workflows/codeql.yml">
+    <img src="https://github.com/kikku25/VeilFrame/actions/workflows/codeql.yml/badge.svg" alt="CodeQL" />
   </a>
-  <a href="https://github.com/kikku25/veilframe/actions/workflows/pages.yml">
-    <img src="https://github.com/kikku25/veilframe/actions/workflows/pages.yml/badge.svg" alt="Pages" />
+  <a href="https://github.com/kikku25/VeilFrame/actions/workflows/pages.yml">
+    <img src="https://github.com/kikku25/VeilFrame/actions/workflows/pages.yml/badge.svg" alt="Pages" />
   </a>
   <a href="./LICENSE">
     <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT" />
@@ -34,7 +34,7 @@
 </p>
 
 <p>
-  <a href="https://kikku25.github.io/veilframe/"><strong>Live App</strong></a>
+  <a href="https://kikku25.github.io/VeilFrame/"><strong>Live App</strong></a>
   &nbsp;·&nbsp;
   <a href="#features">Features</a>
   &nbsp;·&nbsp;

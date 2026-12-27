@@ -5,13 +5,13 @@
   "type": "module",
   "license": "MIT",
   "author": "kikku25",
-  "homepage": "https://kikku25.github.io/veilframe/",
+  "homepage": "https://kikku25.github.io/VeilFrame/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/kikku25/veilframe.git"
+    "url": "https://github.com/kikku25/VeilFrame.git"
   },
   "bugs": {
-    "url": "https://github.com/kikku25/veilframe/issues"
+    "url": "https://github.com/kikku25/VeilFrame/issues"
   },
   "keywords": [
     "screenshot",

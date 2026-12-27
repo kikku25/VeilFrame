@@ -11,7 +11,7 @@ Thank you for helping improve VeilFrame! Every change should protect our core gu
 ## Getting Started
 
 ```bash
-git clone https://github.com/kikku25/veilframe.git
+git clone https://github.com/kikku25/VeilFrame.git
 cd veilframe
 npm ci
 npm run dev
